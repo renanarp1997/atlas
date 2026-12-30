@@ -1,32 +1,18 @@
-# Instalar e configurar o Atlas Full
+# Instalação do Atlas Full
 
-## Antes de baixar
-
-| Recurso | Mínimo previsto para avaliação | Recomendado |
-|---|---|---|
-| Sistema | Windows 10 x64 | Windows 11 x64 |
-| Memória | 8 GB para uso leve, sem garantia de IA local | 16 GB ou mais para Qwen |
-| Disco | 3,75 GB para baixar e aproximadamente 4,33 GB para o conteúdo instalado, mais espaço temporário | 10 GB livres após o download, com espaço adicional para modelos e backups |
-| Áudio | Microfone para comandos de voz e saída de áudio para ouvir respostas | Headset para reduzir eco |
-| Internet | Necessária para baixar os arquivos e usar serviços online | Opcional após instalar para tarefas locais |
-
-Os valores são estimativas de planejamento. Não há mínimo de RAM homologado em várias máquinas. O desempenho local depende da CPU e da memória disponível.
+O alvo é Windows 10 ou 11 de 64 bits, com internet durante a instalação e aproximadamente 10 GB livres no disco do sistema. Recomendamos 16 GB de RAM para o modelo local. Máquinas com 8 GB podem ter lentidão. Use um microfone e uma saída de áudio para conversar por voz.
 
 ## Passo a passo
 
-1. Salve Atlas-Setup.exe, Atlas-Setup-1.bin e Atlas-Setup-2.bin juntos. Aguarde a conclusão dos três downloads. Evite nomes com sufixos como “(1)”.
-2. Compare o SHA-256 de cada arquivo com SHA256SUMS.txt de uma fonte confiável, usando um verificador de arquivos de sua confiança. Se houver diferença ou dúvida sobre a origem, interrompa. Não desative o SmartScreen ou o antivírus.
-3. Abra somente Atlas-Setup.exe. Se aparecer um pedido de disco, confira se as duas partes estão na mesma pasta e pertencem à mesma versão. Não tente extrair nem concatenar os arquivos.
-4. Leia os termos e a política de privacidade. Escolha a pasta do programa. O menu Iniciar terá atalhos para o Atlas e o manual. O atalho na área de trabalho vem selecionado. Iniciar com o Windows é opcional.
-5. Conclua e abra o Atlas. Escolha suas permissões, voz e preferências de memória no assistente inicial. Use sua própria conta do Windows para manter os dados separados.
-6. Para conversar offline, use o modelo local incluído. A primeira resposta pode demorar enquanto o modelo é carregado. Para usar Groq, crie sua própria chave em [Groq Console](https://console.groq.com/keys) e configure-a somente no Atlas. Confira o plano e as cotas da sua organização. O aplicativo não verifica o plano pela chave.
+1. Na [página oficial](https://github.com/renanarp1997/atlas/releases/tag/v4.2.0-rc2-full), baixe apenas **Atlas-Setup.exe**. As partes Atlas-Full são componentes internos. O código-fonte do GitHub não é o instalador.
+2. Confira a origem e o SHA-256. O aplicativo ainda não tem assinatura Authenticode de fornecedor verificado. Preserve as proteções do Windows. Se houver divergência, interrompa.
+3. Abra Atlas-Setup.exe e clique em **Baixar e instalar**. Aguarde a transferência de cerca de 3,75 GB e a verificação dos arquivos. Em caso de falha, confira a rede e o espaço livre antes de tentar de novo.
+4. Leia os termos, escolha a pasta e os atalhos. A inicialização com o Windows é opcional.
+5. No primeiro uso, configure a voz, o microfone e a memória. Para usar o Groq, configure sua própria chave no Atlas e verifique o plano na sua conta. Nunca envie a chave ao distribuidor. O Qwen funciona localmente após a instalação.
+6. Com microfone autorizado, diga “Atlas, abrir”, pergunte as horas e diga “Atlas, pare”. Para desligar a escuta, pause o microfone na bandeja. Para encerrar, escolha Sair.
 
-## Controles e dados
+## Atualizações e remoção
 
-Com a conversa ativa, faça a próxima pergunta sem repetir o nome do assistente. “Atlas, pare” encerra a conversa e oculta o HUD. A pausa do microfone é persistente. Para voltar, use Retomar no HUD ou Ligar microfone na bandeja. Para encerrar o programa, escolha Sair na bandeja.
+Abra Ajustes → Evolução, escolha Stable, marque a consulta diária e salve. O Atlas procura pacotes compatíveis publicados em renanarp1997/atlas. A consulta pode ser adiada durante jogos, conversas e horários de silêncio. Uma nova versão exige confirmação para baixar e outra para instalar. O canal Beta é opcional. Mudanças no próprio atualizador, nos modelos ou nas dependências podem exigir outro instalador completo.
 
-Revise os fatos em Ajustes → Memórias e identidade. O modo adulto é opcional, exclusivo para maiores de idade e começa desligado. O perfil do usuário fica em %LOCALAPPDATA%\Atlas. Não entregue essa pasta a outras pessoas.
-
-## Atualizar ou remover
-
-Guarde o instalador e as duas partes da mesma versão. Antes de atualizar, faça um backup privado. A atualização manual usa a mesma pasta. Para remover, escolha Desinstalar Atlas no menu Iniciar. Responda **Não** à exclusão dos dados para manter histórico, preferências e credenciais. Excluir os dados pode ser irreversível.
+Os dados permanecem no perfil do Windows, em %LOCALAPPDATA%\Atlas. Guarde backups particulares antes de atualizar. Na remoção pelo menu Iniciar, responda Não à exclusão dos dados para preservar as conversas e configurações.

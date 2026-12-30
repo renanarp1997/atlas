@@ -1,23 +1,15 @@
-# Atlas 4.2 RC2 Full
+# Atlas 4.2 RC2 Full para Windows x64
 
-Assistente pessoal para Windows x64 com interface de comando por voz, memória local e inteligência artificial sob demanda.
+**Pré-lançamento para avaliação.** Assistente pessoal com HUD, voz em português, memória local, Atlas Guardian, Qwen 3.5 4B e Ollama. Groq é opcional.
 
-**Versão de avaliação.** Esta edição inclui Qwen 3.5 4B, Ollama, reconhecimento Whisper e síntese de voz em português. O Groq é opcional e usa a conta de quem instalou. O Atlas Guardian permanece ativo mesmo com o modo adulto habilitado.
+## [Baixar Atlas-Setup.exe](https://github.com/renanarp1997/atlas/releases/download/v4.2.0-rc2-full/Atlas-Setup.exe)
 
-## Instalação
+1. Baixe somente **Atlas-Setup.exe** pelo link acima.
+2. Dê dois cliques e escolha **Baixar e instalar**. Mantenha a internet conectada durante o download de cerca de 3,75 GB. O instalador verifica cada componente automaticamente.
+3. Escolha as permissões do seu perfil. Você pode conversar localmente ou configurar sua própria chave Groq.
 
-Baixe os três arquivos da mesma versão em uma única pasta. O conjunto ocupa cerca de 3,75 GB.
+Não é necessário instalar Python, Git ou um editor. Reserve 10 GB livres para a instalação. Recomendamos 16 GB de RAM. A validação em outros computadores ainda está pendente. O Windows pode alertar sobre fornecedor não verificado. Confira a procedência e preserve as proteções do sistema.
 
-| Arquivo | Uso |
-|---|---|
-| Atlas-Setup.exe | Abra com dois cliques depois de baixar as duas partes |
-| Atlas-Setup-1.bin | Primeira parte dos componentes |
-| Atlas-Setup-2.bin | Segunda parte dos componentes |
+Em **Ajustes → Evolução**, selecione Stable e ative a consulta diária para receber avisos de atualizações compatíveis. Download e instalação exigem confirmação. O canal Beta requer autorização separada.
 
-Mantenha os nomes originais. O instalador lê as partes automaticamente. Nenhum terminal, Python, Git ou editor externo é necessário. Se o Windows exibir um alerta, confirme a origem e a integridade antes de continuar. O instalador não possui assinatura digital de um fornecedor verificado.
-
-Consulte o [manual de instalação](Manual-de-instalacao.md), as [notas da versão](Notas-da-versao.md), os [termos](Termos.txt) e a [política de privacidade](Privacidade.txt). Os avisos de terceiros estão em Licencas.zip. Os hashes estão em SHA256SUMS.txt.
-
-## Primeiro teste
-
-Autorize o microfone se quiser usar a voz. Diga “Atlas, abrir”, pergunte “Que horas são?” e diga “Atlas, pare”. A interface deve se ocultar e o detector local continuará disponível. Para desligar a escuta, pause o microfone na bandeja.
+[Manual](Manual-de-instalacao.md) · [Notas da versão](Notas-da-versao.md) · [Privacidade](Privacidade.txt) · [Termos](Termos.txt) · [Licenças](Licencas.zip) · [SHA-256](SHA256SUMS.txt)
