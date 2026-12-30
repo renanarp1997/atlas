@@ -1,0 +1,20 @@
+﻿Atlas 4.2 • Política de privacidade da versão de avaliação
+30 de dezembro de 2026
+
+O Atlas usa o microfone autorizado para reconhecer comandos localmente. Em espera, processa áudio em memória para detectar a ativação. Desligue o microfone na interface para impedir essa escuta. Ocultar a janela mantém a ativação disponível se autorizada. A operação normal não mantém gravação contínua em disco.
+
+Conversas e memórias habilitadas ficam em SQLite no perfil do Windows, em %LOCALAPPDATA%\Atlas. Consulte e remova itens pelo painel de memórias e histórico. O modo temporário evita novos registros de conversa, mas pode gerar diagnósticos. Exclusões não apagam exportações, cópias de segurança ou arquivos criados separadamente. Proteja seu perfil e os backups. O banco não possui criptografia própria.
+
+A edição Online não contém o modelo gerador local. Solicitações reservadas ao dispositivo podem exigir a instalação da edição Full. O modo Groq envia o pedido e, quando autorizado, até três pares recentes da conversa online. Para planejamento, pode enviar o objetivo aprovado e o catálogo. A chave pessoal fica no Gerenciador de Credenciais do Windows quando salva. A pesquisa envia consultas aos provedores selecionados. Serviços externos recebem também dados de conexão e seguem suas próprias políticas. Desative nuvem e internet para consultas locais. Não forneça segredos ou dados de menores. A detecção de dados pessoais é parcial.
+
+Leitura de tela ou documentos exige autorização. Revise o material antes de permitir a leitura. Texto e respostas podem ser exibidos ou falados diante de terceiros.
+
+O Guardian registra hora, etapa e categoria no guardian.log da pasta de estado. O limite é de 128 KiB por arquivo com duas cópias rotativas. Outros diagnósticos do Atlas são independentes. Os dados locais permanecem até exclusão ou rotação. Antes da distribuição pública, o responsável deve identificar o fornecedor, contato, prazos de retenção e canais para solicitações de privacidade.
+
+Conversas íntimas e modo adulto
+Educação, orientação, saúde, prevenção e apoio a vítimas continuam disponíveis. A opção 18+ é desligada inicialmente e exige autodeclaração na interface. Não são solicitados documentos ou data de nascimento. Ao encerrar a conversa com “Atlas, pare”, a autorização termina. Se alguém informar ser menor, a ativação fica bloqueada até o encerramento do aplicativo. Não há validação independente de identidade ou idade.
+
+Pedidos íntimos identificados seguem para processamento local sem inclusão automática na memória ou no histórico. Não há opção de gravá-los como memória nesta versão. Texto ainda pode aparecer na tela e ser falado. É possível que linguagem indireta ou mensagens de continuação não sejam identificadas. Use a conversa temporária e desligue as consultas externas se precisar de privacidade adicional.
+
+Evolução e saúde
+As métricas recentes ficam na memória do programa. O relatório local exportado por escolha do usuário inclui horários, perfil, estado do microfone e da conexão, processos e consumo de memória, sem transcrições. Esta edição não tem repositório configurado. Em edições configuradas, consultas manuais ou autorizadas e downloads expõem o IP e metadados de conexão ao GitHub, sem enviar seu histórico, suas chaves ou seu banco de dados. Backups locais do banco podem conter informações pessoais.
